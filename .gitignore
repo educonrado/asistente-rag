@@ -1,0 +1,119 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.project
+.pydevproject
+.settings/
+*.iml
+
+# Project-specific
+chroma_db/
+models/*.gguf
+models/*.bin
+logs/
+*.log
+*.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+~*
+.#*
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Data and Testing
+*.csv
+*.xlsx
+*.xls
+test_output/
+test_data/
+
+# Cache
+.cache/
+*.cache
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+dist/
+htmlcov/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Editor backup files
+*.bak
+*.orig
+*~
+
+# Node (if using JavaScript tools)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Poetry
+poetry.lock
+
+# Large files (uncomment if needed)
+# *.pdf
+# *.docx
+# *.pptx
+
+# Specific to this project
+data/pdf_prueba/*.pdf
+!.gitkeep
+.history/

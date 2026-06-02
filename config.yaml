@@ -1,0 +1,21 @@
+# Configuración
+
+# Parámetros de indexación
+
+indexacion:
+  # Caracteres por fragmentos 
+  chunk_size: 2000
+  # Solapamiento entre fragmentos
+  chunk_overlap: 250
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+
+# Parámetros de búsqueda
+busqueda:
+  # Números de fragmentos a recuperar
+  top_k: 5
+
+# Rutas
+rutas:
+  chroma_db: "./chroma_db"
+  models: "./models"
+  logs: "./logs"
